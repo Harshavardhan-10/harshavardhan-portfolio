@@ -10,7 +10,7 @@
     "I’m particularly interested in full-stack development, backend engineering and AI-powered applications. From secure user management systems and expense tracking platforms to machine-learning projects, I focus on writing clean code, solving problems effectively and continuously improving my technical skills.",
   ],
   location: "Bengaluru, India",
-  email: "rharsha102002@gmail.com",
+  email: "harshavardhanreddy.tech@gmail.com",
   avatar: "/profile/profile.png",
   resumeUrl: "/resume.pdf",
   githubUsername: "Harshavardhan-10",
