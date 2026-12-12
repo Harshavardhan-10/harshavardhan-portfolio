@@ -18,9 +18,11 @@ export const experiences: Experience[] = [
     description:
       "Developing and maintaining enterprise insurance applications for HDFC Life, with a focus on payment processing, policy validation, API integration, and production support.",
     highlights: [
-      "Developed and maintained policy premium payment workflows involving policy validation, payment verification, reconciliation, and receipt generation.",
-      "Delivered 12+ business requirements, including WhatsApp payments, new payment mode integrations, Loan Against Payment, JWT authentication, rate limiting, and policy validations.",
-      "Automated 3 daily transaction reports and failed-posting retry batches, saving 2–3 hours daily while optimizing SQL queries and payment processing performance.",
+      "Developed and maintained Java-based payment applications using Spring Boot, supporting high-volume transactions across payment processing, reconciliation, and receipt generation.",
+      "Delivered 15+ business requirements, including WhatsApp Payments, integration of new payment channels, policy services, CRM integrations, and third-party financial service integrations.",
+      "Implemented REST and SOAP APIs for payment initiation and policy enquiries, secured with JWT-based authentication and Apigee rate limiting, supporting 50,000+ requests/day.",
+      "Automated 3 daily transaction reports and retry batches, reducing manual effort by 2–3 person-hours per day and improving payment processing efficiency.",
+      "Optimized SQL queries and batch jobs, cutting reconciliation runtime from 45 to 10 minutes and maintained Jenkins CI/CD, shortening releases 30% and resolving 40+ production incidents.",
     ],
     tech: ["Java", "Spring Boot", "Oracle DB", "AWS", "RESTFul APIs", "IBM Integration Designer"],
     current: true,
